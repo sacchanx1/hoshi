@@ -1,0 +1,56 @@
+{
+  "bot_info": {
+    "name": "Enhanced Reaction Role Bot",
+    "description": "A Discord bot for creating customizable reaction-role buttons with image support",
+    "version": "2.0.0"
+  },
+  "settings": {
+    "max_roles_per_message": 25,
+    "max_button_text_length": 80,
+    "max_embed_title_length": 256,
+    "max_embed_description_length": 4000,
+    "max_image_url_length": 500,
+    "auto_draft_saving": true,
+    "draft_cleanup_days": 30
+  },
+  "permissions": {
+    "required_bot_permissions": [
+      "manage_roles",
+      "send_messages",
+      "embed_links",
+      "use_slash_commands",
+      "attach_files"
+    ],
+    "required_user_permissions": [
+      "manage_roles"
+    ],
+    "allowed_roles": {
+      "enabled": true,
+      "role_names": [
+        "OWNER",
+        "General Manager",
+        "Server Designer",
+        "cutei",
+        "الملكه ربر"
+      ],
+      "fallback_to_permissions": true
+    }
+  },
+  "server_whitelist": {
+    "enabled": true,
+    "allowed_server_ids": [
+      "1172109855797018685",
+      "1333559565093961758",
+      "1394472492638277712",
+      "1262393190187536384",
+      "1395127361384480858",
+      "1393971817705902302"
+    ]
+  },
+  "features": {
+    "image_support": true,
+    "dual_embed_system": true,
+    "auto_draft_saving": true,
+    "advanced_validation": true
+  }
+}
